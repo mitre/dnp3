@@ -12,7 +12,6 @@ The following table outlines MITRE ATT&CK for ICS coverage provided by the DNP3 
 |:--|:--|:--|
 | Automated Collection       | Device Restart/Shutdown | Command Message              | 
 | Point & Tag Identification | Reporting Message       |       Modify Parameter       |
-|                            | Denial of Service       |                              |
 
 ### Ability Overview Tables
 The following table(s) list each plugin ability by their corresponding tactic.

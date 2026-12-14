@@ -4,8 +4,8 @@
     Toggle breaker(s) using activation model (uses separate trip and close
     indices).
   tactic: impair-process-control
-  technique_id: T0855
-  technique_name: Unauthorized Command Message
+  technique_id: T1692.001
+  technique_name: Command Message
   executors:
   - platform: linux
     name: sh
@@ -54,8 +54,8 @@
     Toggle breaker(s) using activation model (uses separate trip and close
     indices).
   tactic: impair-process-control
-  technique_id: T0855
-  technique_name: Unauthorized Command Message
+  technique_id: T1692.001
+  technique_name: Command Message
   executors:
   - platform: linux
     name: sh

@@ -1,7 +1,7 @@
 # DNP3
 The DNP3 plugin for Caldera provides adversary emulation abilities specific to the DNP3 control systems protocol.
 
-v2.0.3 released 11 Nov 2026
+v2.0.4 released 13 Dec 2026
 
 ## Overview
 The DNP3 plugin provides __11__ unique abilities specific to the DNP3 protocol offered for both serial and TCP connections (22 total abilities). This is accomplished not through exploitation, but rather by leveraging native functionality within the protocol. 
@@ -10,9 +10,8 @@ The following table outlines MITRE ATT&CK for ICS coverage provided by the DNP3 
 
 | [Collection](#collection-abilities) | [Inhibit Response Function](#inhibit-response-function-abilities) | [Impair Process Control](#impair-process-control-abilities) |
 |:--|:--|:--|
-| Automated Collection       | Device Restart/Shutdown | Unauthorized Command Message | 
-| Point & Tag Identification | Block Reporting Message |       Modify Parameter       |
-|                            | Denial of Service       |                              |
+| Automated Collection       | Device Restart/Shutdown | Command Message              | 
+| Point & Tag Identification | Reporting Message       |       Modify Parameter       |
 
 ### Ability Overview Tables
 The following table(s) list each plugin ability by their corresponding tactic.
@@ -30,14 +29,14 @@ The following table(s) list each plugin ability by their corresponding tactic.
 |:--|:--|:--|
 |[DNP3 - Cold Restart](#dnp3---cold-restart) | Device Restart/Shutdown | T0816 |
 |[DNP3 - Warm Restart](#dnp3---warm-restart) | Device Restart/Shutdown | T0816 |
-|[DNP3 - Disable Unsolicited Messages](#dnp3---disable-unsolicited-messages) | Block Reporting Message | T0804 |
+|[DNP3 - Disable Unsolicited Messages](#dnp3---disable-unsolicited-messages) | Reporting Message | T1691.002 |
 
 #### Impair Process Control Abilities
 | Ability | Technique | Technique Id |
 |:--|:--|:--|
-|[DNP3 - Operate](#dnp3---operate)|Unauthorized Command Message|T0855|
-|[DNP3 - Toggle (Two-Output Model)](#dnp3---toggle-two-output-model)|Unauthorized Command Message|T0855|
-|[DNP3 - Toggle (Activation Model)](#dnp3---toggle-activation-model)|Unauthorized Command Message|T0855|
+|[DNP3 - Operate](#dnp3---operate)|Command Message|T1692.001|
+|[DNP3 - Toggle (Two-Output Model)](#dnp3---toggle-two-output-model)|Command Message|T1692.001|
+|[DNP3 - Toggle (Activation Model)](#dnp3---toggle-activation-model)|Command Message|T1692.001|
 |[DNP3 - Set Analog](#dnp3---set-analog)|Modify Parameter|T0836|
 
 

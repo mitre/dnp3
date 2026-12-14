@@ -2,8 +2,8 @@
   name: DNP3 (TCP) - Disable Unsolicited Messages
   description: Disable unsolicited messages on the outstation.
   tactic: inhibit-response-function 
-  technique_id: T0804
-  technique_name: Block Reporting Message
+  technique_id: T1691.002
+  technique_name: Reporting Message
   executors:
   - platform: linux
     name: sh
@@ -44,8 +44,8 @@
   name: DNP3 (Serial) - Disable Unsolicited Messages
   description: Disable unsolicited messages on the outstation.
   tactic: inhibit-response-function 
-  technique_id: T0804
-  technique_name: Block Reporting Message
+  technique_id: T1691.002
+  technique_name: Reporting Message
   executors:
   - platform: linux
     name: sh

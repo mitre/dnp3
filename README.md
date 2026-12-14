@@ -1,6 +1,6 @@
 # MITRE Caldera™ for OT plugin: plugin: DNP3
 
-A [MITRE Caldera™ for OT](https://github.com/mitre/caldera-ot) plugin supplying [Apache Caldera](https://github.com/apache/caldera) with DNP3 protocol TTPs mapped to MITRE ATT&CK® for ICS [v14](https://attack.mitre.org/resources/updates/updates-october-2023/). This is part of a series of plugins that provide added threat emulation capability for Operational Technology (OT) environments. 
+A [MITRE Caldera™ for OT](https://github.com/mitre/caldera-ot) plugin supplying [Apache Caldera](https://github.com/apache/caldera) with DNP3 protocol TTPs mapped to MITRE ATT&CK® for ICS [v20](https://attack.mitre.org/resources/updates/updates-october-2026/). This is part of a series of plugins that provide added threat emulation capability for Operational Technology (OT) environments. 
 
 Full DNP3 plugin [documentation](docs/dnp3.md) can be viewed as part of fieldmanual, once the Caldera server is running. 
 

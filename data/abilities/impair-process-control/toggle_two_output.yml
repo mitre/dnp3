@@ -2,8 +2,8 @@
   name: DNP3 (TCP) - Toggle (Two Output Model)
   description: Toggle breaker(s) using complementary two-output model (uses TRIP/CLOSE trip codes on the same index).
   tactic: impair-process-control
-  technique_id: T0855
-  technique_name: Unauthorized Command Message
+  technique_id: T1692.001
+  technique_name: Command Message
   executors:
   - platform: linux
     name: sh
@@ -48,8 +48,8 @@
   name: DNP3 (Serial) - Toggle (Two Output Model)
   description: Toggle breaker(s) using complementary two-output model (uses TRIP/CLOSE trip codes on the same index).
   tactic: impair-process-control
-  technique_id: T0855
-  technique_name: Unauthorized Command Message
+  technique_id: T1692.001
+  technique_name: Command Message
   executors:
   - platform: linux
     name: sh

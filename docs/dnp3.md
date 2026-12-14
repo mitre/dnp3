@@ -10,8 +10,8 @@ The following table outlines MITRE ATT&CK for ICS coverage provided by the DNP3 
 
 | [Collection](#collection-abilities) | [Inhibit Response Function](#inhibit-response-function-abilities) | [Impair Process Control](#impair-process-control-abilities) |
 |:--|:--|:--|
-| Automated Collection       | Device Restart/Shutdown | Unauthorized Command Message | 
-| Point & Tag Identification | Block Reporting Message |       Modify Parameter       |
+| Automated Collection       | Device Restart/Shutdown | Command Message              | 
+| Point & Tag Identification | Reporting Message       |       Modify Parameter       |
 |                            | Denial of Service       |                              |
 
 ### Ability Overview Tables
@@ -30,14 +30,14 @@ The following table(s) list each plugin ability by their corresponding tactic.
 |:--|:--|:--|
 |[DNP3 - Cold Restart](#dnp3---cold-restart) | Device Restart/Shutdown | T0816 |
 |[DNP3 - Warm Restart](#dnp3---warm-restart) | Device Restart/Shutdown | T0816 |
-|[DNP3 - Disable Unsolicited Messages](#dnp3---disable-unsolicited-messages) | Block Reporting Message | T0804 |
+|[DNP3 - Disable Unsolicited Messages](#dnp3---disable-unsolicited-messages) | Reporting Message | T1691.002 |
 
 #### Impair Process Control Abilities
 | Ability | Technique | Technique Id |
 |:--|:--|:--|
-|[DNP3 - Operate](#dnp3---operate)|Unauthorized Command Message|T0855|
-|[DNP3 - Toggle (Two-Output Model)](#dnp3---toggle-two-output-model)|Unauthorized Command Message|T0855|
-|[DNP3 - Toggle (Activation Model)](#dnp3---toggle-activation-model)|Unauthorized Command Message|T0855|
+|[DNP3 - Operate](#dnp3---operate)|Command Message|T1692.001|
+|[DNP3 - Toggle (Two-Output Model)](#dnp3---toggle-two-output-model)|Command Message|T1692.001|
+|[DNP3 - Toggle (Activation Model)](#dnp3---toggle-activation-model)|Command Message|T1692.001|
 |[DNP3 - Set Analog](#dnp3---set-analog)|Modify Parameter|T0836|
 
 
